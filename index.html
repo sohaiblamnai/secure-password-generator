@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="passwordgenerator.js"></script>
+    <title>Secure Password Generator</title>
+    <style>
+        body {
+    background-color: bisque;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+input[type="text"] {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+input[type="button"] {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="button"]:hover {
+    background-color: #555;
+}
+    </style>
+</head>
+<body>    
+    <div class="container">
+        <h1>Secure Password Generator</h1>
+        <input type="text" placeholder="Generated password" size="16"  id="password-display"><br><br>
+        <input type="button"  value="Generate" onclick="password();">
+        <p style="font-size: 12px; color: gray;">Client-side generation: No data is sent to the server.</p>
+    </div>
+</body>
+</html>
